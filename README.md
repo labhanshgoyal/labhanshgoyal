@@ -43,7 +43,7 @@ Also working with: `LightGBM` · `XGBoost` · `FAISS` · `DuckDB` · `spaCy` · 
 
 ## Experience
 
-**ML Research Intern — ### [Real-Time Contactless HCI for Space Missions](https://github.com/labhanshgoyal/EdgeGesture-HCI) (ISRO)**
+**ML Research Intern — [Real-Time Contactless HCI for Space Missions](https://github.com/labhanshgoyal/EdgeGesture-HCI) (ISRO)**
 *Maulana Azad National Institute of Technology (MANIT), Bhopal* · June 2026 – July 2026
 
 - Developed a real-time contactless gesture recognition system for ISRO spacecraft, achieving 91.7% accuracy and a 0.89 macro F1-score across 11 gesture classes using a hybrid CNN-GRU architecture.
